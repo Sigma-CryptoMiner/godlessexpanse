@@ -1,0 +1,24 @@
+Items: {
+	StiriaticStriker: {
+		DisplayName: Stiriatic Striker
+		Tooltip: 
+		'''
+		Left click to mine and chop, right click to hammer
+		One of the most powerful tools ever. 
+		Can mine Natrisodic Cluster
+		'''
+	}
+
+	NatrisodicLaserDestroyer: {
+		DisplayName: Natrisodic Laser Destroyer
+		Tooltip: Left click to mine and chop, right click to hammer
+	}
+}
+
+Projectiles.DestroyerLaser.DisplayName: Destroyer Laser
+Keybinds.DestroyerLaser.DisplayName: Destroyer Laser
+
+Common: {
+	Unbound: an unbound key
+	LaserHint: Press {0} to fire a beam that carves through terrain
+}

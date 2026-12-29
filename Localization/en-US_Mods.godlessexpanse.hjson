@@ -1,0 +1,467 @@
+# This file will automatically update with entries for new content after a build and reload.
+# Please read https://github.com to learn more about localization and these files.
+
+Items: {
+	CosmiliteSlag: {
+		DisplayName: Cosmilite Slag
+		Tooltip: Raw cosmic ore from the sky
+	}
+
+	NatrisodicCluster: {
+		DisplayName: Natrisodic Cluster
+		Tooltip: Four essences locked in pale stone
+	}
+
+	NatrisodicBar: {
+		DisplayName: Natrisodic Bar
+		Tooltip: It flickers with reactive essence
+	}
+
+	NatrisodicPlating: {
+		DisplayName: Natrisodic Plating
+		Tooltip: Used to build sixth tier Draedon arsenal weapons
+	}
+
+	ReactiveCore: {
+		DisplayName: Reactive Core
+		Tooltip:
+			'''
+			Summons Sodis, the Reactive Guardian
+			Not consumable
+			'''
+	}
+
+	CoreOfFinality: {
+		Tooltip: "[ceffect/dog:'A radiant crystal of light invoked from the good and evil of the world']"
+		DisplayName: Core of Finality
+	}
+
+	CoreOfTheForest: {
+		Tooltip: "[ceffect/dog:'A natural acorn of light grown from the soil of the world's forests']"
+		DisplayName: Core of the Forest
+	}
+
+	CoreOfTheDesert: {
+		Tooltip: "[ceffect/dog:'A soaring eagle of light raised from the sands of the world's deserts']"
+		DisplayName: Core of the Desert
+	}
+
+	CoreOfTheTundra: {
+		Tooltip: "[ceffect/dog:'An icy insignia of light compacted from the slush and snow of the world's tundra']"
+		DisplayName: Core of the Tundra
+	}
+
+	CoreOfTheJungle: {
+		Tooltip: "[ceffect/dog:'A lush leaf of light cultured from the deep mud of the world's jungle']"
+		DisplayName: Core of the Jungle
+	}
+
+	CoreOfTheOcean: {
+		Tooltip: "[ceffect/dog:'A watery trident of light poured from the water of the world's ocean']"
+		DisplayName: Core of the Ocean
+	}
+
+	CoreOfTheGlowingMushrooms: {
+		Tooltip: "[ceffect/dog:'A psychedelic mushroom of light coalesced from the infected mud of the world's fungus infection']"
+		DisplayName: Core of the Glowing Mushrooms
+	}
+
+	CoreOfTheStars: {
+		Tooltip: "[ceffect/dog:'A shining star of light spawned from the clouds of the world's atmosphere']"
+		DisplayName: Core of the Stars
+	}
+
+	CoreOfTheDungeon: {
+		Tooltip: "[ceffect/dog:'A symbolic skull of light built from the chambers of the world's dungeon']"
+		DisplayName: Core of the Dungeon
+	}
+
+	CoreOfTheUnderworld: {
+		Tooltip: "[ceffect/dog:'A hellish relic of light conjured from the flames of the world under']"
+		DisplayName: Core of the Underworld
+	}
+
+	CoreOfTheCorruption: {
+		Tooltip: "[ceffect/dog:'A defiled orb of light created of the world's sin']"
+		DisplayName: Core of the Corruption
+	}
+
+	CoreOfTheCrimson: {
+		Tooltip: "[ceffect/dog:'A brutal heart of light borne of the world's blood and flesh']"
+		DisplayName: Core of the Crimson
+	}
+
+	CoreOfTheHallow: {
+		Tooltip: "[ceffect/dog:'A sanctified butterfly of light formed of the essence of the world's defender']"
+		DisplayName: Core of the Hallow
+	}
+
+	CoreOfTheAbyss: {
+		Tooltip: "[ceffect/dog:'An ancient runestone of light carved of the voidstone of the world's depths']"
+		DisplayName: Core of the Abyss
+	}
+
+	CoreOfTheAstralInfection: {
+		Tooltip: "[ceffect/dog:'A crazed monolith of light astralized from the blighted ground of another world's infection']"
+		DisplayName: Core of the Astral Infection
+	}
+
+	CoreOfTheBrimstoneCrags: {
+		Tooltip: "[ceffect/dog:'A sinister icon of light forged of the slag of the underworld's hellish crags']"
+		DisplayName: Core of the Brimstone Crags
+	}
+
+	CoreOfTheSulphurousSea: {
+		Tooltip: "[ceffect/dog:'An unreal shark of light sulfurized from the acidic beaches of the world's once-pure ocean']"
+		DisplayName: Core of the Sulphurous Sea
+	}
+
+	CoreOfTheSunkenSea: {
+		Tooltip: "[ceffect/dog:'A gleaming pearl of light welled out of the navystone of the world's ancient sea']"
+		DisplayName: Core of the Sunken Sea
+	}
+
+	StaffofEverlastingBliss: {
+		DisplayName: Staff of Everlasting Bliss
+		Tooltip: Casts an endless blade beam that bursts into seeking diamonds when touched
+	}
+
+	BerserkersBlade: {
+		DisplayName: Berserker's Blade
+		Tooltip: Strikes release seeking diamonds
+	}
+
+	BirdStaff: {
+		DisplayName: Bird Staff
+		Tooltip: Summons a tiny bird
+	}
+
+	Hyperigun: {
+		DisplayName: Hyperigun
+		Tooltip:
+			'''
+			Uses rockets as ammo
+			Diamond rockets split twice
+			'''
+	}
+
+	Weapons: {
+		Rogue: {
+			DiamondDuster: {
+				DisplayName: Diamond Duster
+				Tooltip:
+					'''
+					Follows your cursor and spits diamonds at enemies
+					Stealth strikes tether it to you with a blade beam
+					'''
+			}
+		}
+	}
+
+	Lore: {
+		LoreDreamAnomaly: {
+			DisplayName: Dream
+			Tooltip: ""
+			Lore:
+				'''
+				[c/FFAAAA:Wake up.]
+				[c/FCA7A7:Wake up.]
+				[c/F8A3A3:Wake up.]
+				[c/F5A0A0:Wake up.]
+				[c/F29C9C:Wake up.]
+				[c/EE9999:Wake up.]
+				[c/EB9595:Wake up.]
+				[c/E79292:Wake up.]
+				[c/E48E8E:Wake up.]
+				[c/E18B8B:Wake up.]
+				[c/DD8787:Wake up.]
+				[c/DA8484:Wake up.]
+				[c/D78080:Wake up.]
+				[c/D37D7D:Wake up.]
+				[c/D07979:Wake up.]
+				[c/CC7676:Wake up.]
+				[c/C97272:Wake up.]
+				[c/C66F6F:Wake up.]
+				[c/C26C6C:Wake up.]
+				[c/BF6868:Wake up.]
+				[c/BC6565:Wake up.]
+				[c/B86161:Wake up.]
+				[c/B55E5E:Wake up.]
+				[c/B25A5A:Wake up.]
+				[c/AE5757:Wake up.]
+				[c/AB5353:Wake up.]
+				[c/A75050:Wake up.]
+				[c/A44C4C:Wake up.]
+				[c/A14949:Wake up.]
+				[c/9D4545:Wake up.]
+				[c/9A4242:Wake up.]
+				[c/973E3E:Wake up.]
+				[c/933B3B:Wake up.]
+				[c/903838:Wake up.]
+				[c/8D3434:Wake up.]
+				[c/893131:Wake up.]
+				[c/862D2D:Wake up.]
+				[c/822A2A:Wake up.]
+				[c/7F2626:Wake up.]
+				[c/7C2323:Wake up.]
+				[c/781F1F:Wake up.]
+				[c/751C1C:Wake up.]
+				[c/721818:Wake up.]
+				[c/6E1515:Wake up.]
+				[c/6B1111:Wake up.]
+				[c/670E0E:Wake up.]
+				[c/640A0A:Wake up.]
+				[c/610707:Wake up.]
+				[c/5D0303:Wake up.]
+				[c/5A0000:Wake up.]
+				'''
+		}
+
+		LoreSodis: {
+			DisplayName: Lore Sodis
+			Tooltip: ""
+		}
+	}
+
+	EntropyCrystal: {
+		Tooltip: "'The power of an entropic god flows through this crystal'"
+		DisplayName: Entropy Crystal
+	}
+
+	EntropicSkull: {
+		DisplayName: Entropic Skull
+		Tooltip:
+			'''
+			Calls forth a being from beyond this world
+			Once it has ascended, left click calls its ascended form and right click calls the Spawn
+			Not consumable
+			'''
+	}
+
+	SkylacStone: {
+		Tooltip: ""
+		DisplayName: Skylac Stone
+	}
+
+	SkylacSand: {
+		Tooltip: ""
+		DisplayName: Skylac Sand
+	}
+
+	RipperShark: {
+		Tooltip: ""
+		DisplayName: Ripper Shark
+	}
+
+	EssericOre: {
+		Tooltip: A chunk of voidstone that has been infused with magical properties
+		DisplayName: Esseric Ore
+	}
+
+	EssericBar: {
+		Tooltip: A magical bar. It's cracking apart...
+		DisplayName: Esseric Bar
+	}
+
+	Esserforge: {
+		Tooltip: The pinnacle of engineering. Can be used to craft everything and anything.
+		DisplayName: Esserforge
+	}
+
+	AbysscentPickaxe: {
+		DisplayName: Abysscent Pickaxe
+		Tooltip:
+			'''
+			A pickaxe from the depths of the sky 
+			It's quite powerful, but maybe it could be further empowered with a strong material?
+			'''
+	}
+
+	EntropicHeart: {
+		Tooltip:
+			'''
+			Permanently increases maximum life by 50
+			Can only be used once
+			'''
+		DisplayName: Entropic Heart
+	}
+
+	WyrmTooth: {
+		Tooltip: A blessed tooth, harder than the strongest of Cosmilite
+		DisplayName: Wyrm Tooth
+	}
+
+	Stratostone: {
+		Tooltip: ""
+		DisplayName: Stratostone
+	}
+
+	StiriaticOre: {
+		Tooltip: A chunk of the hottest material known to Terraria
+		DisplayName: Stiriatic Ore
+	}
+
+	StiriaticBar: {
+		Tooltip: It's amazing how it does not melt under the pressure
+		DisplayName: Stiriatic Bar
+	}
+
+	ShadowspecOre: {
+		Tooltip: The power of the void pulses through this metal
+		DisplayName: Shadowspec Ore
+	}
+
+	Pyrethalon: {
+		DisplayName: Pyrethalon
+		Tooltip:
+			'''
+			An abyssal wyrm's last stand, immortalized by your swing
+			Can mine Stiriatic Ore
+			'''
+	}
+
+	SparklyDoomsayerSigil: {
+		Tooltip:
+			'''
+			Summons the Ancient Doomsayer
+			Not consumable
+			'''
+		DisplayName: Sparkly Doomsayer Sigil
+	}
+
+	MaskShard: {
+		Tooltip: ""
+		DisplayName: Mask Shard
+	}
+}
+
+NPCs: {
+	SodisBoss.DisplayName: Sodis, the Reactive Guardian
+	SodisClone.DisplayName: Sodis' Essence
+	ReactiveMinion.DisplayName: Reactive Minion
+	DreamAnomaly.DisplayName: Dream Anomaly
+	Plenum.DisplayName: Plenum
+	HollowSpawn.DisplayName: Godless Spawn
+	HollowAscended.DisplayName: Entropic God, Noxus
+	VoidMinnow.DisplayName: Void Minnow
+	AbyssAngler.DisplayName: Abyss Angler
+	HollowAscendedRightHand.DisplayName: Noxus' Right Hand
+	HollowAscendedLeftHand.DisplayName: Noxus' Left Hand
+	StiriaticSlime.DisplayName: Stiriatic Slime
+	EssericSlime.DisplayName: Esseric Slime
+	DoomsayerClone.DisplayName: Doomsayer Clone
+	AncientDoomsayer.DisplayName: Ancient Doomsayer
+}
+
+Projectiles: {
+	ReactiveFlame.DisplayName: Reactive Flame
+	ReactiveLaser.DisplayName: Reactive Laser
+	ReactiveStar.DisplayName: Reactive Star
+	SodisShockwave.DisplayName: Sodis Shockwave
+	ReactiveWheel.DisplayName: Reactive Wheel
+	MinionOrb.DisplayName: Minion Orb
+	GiantReactiveOrb.DisplayName: Giant Reactive Orb
+	WaveOrb.DisplayName: Wave Orb
+	LaserSeed.DisplayName: Laser Seed
+	ErraticBolt.DisplayName: Erratic Bolt
+	WaterfreezeDart.DisplayName: Waterfreeze Dart
+	WaterfreezeMissile.DisplayName: Waterfreeze Missile
+	ReactiveBlast.DisplayName: Reactive Blast
+	TempBlock.DisplayName: Temp Block
+	FastOrb.DisplayName: Fast Orb
+	DreamDiamond.DisplayName: Stardust Diamond
+	DreamBlade.DisplayName: Dream Blade
+	DreamOrbitDiamond.DisplayName: Dream Orbit Diamond
+	DreamRing.DisplayName: Dream Ring
+	BirdDiamond.DisplayName: Bird Diamond
+	BirdLaser.DisplayName: Bird Laser
+	BlissBeam.DisplayName: Bliss Beam
+	DiamondDusterProj.DisplayName: Diamond Duster Proj
+	DreamShard.DisplayName: Dream Shard
+	DusterTether.DisplayName: Duster Tether
+	HyperiRocket.DisplayName: Hyperi Rocket
+	TinyBird.DisplayName: Tiny Bird
+	EntropyShard.DisplayName: Entropy Shard
+	ShellFragment.DisplayName: Shell Fragment
+	EntropyOrb.DisplayName: Entropy Orb
+	DarkFireball.DisplayName: Dark Fireball
+	DoomsayerBossProjectile.DisplayName: Doomsayer Boss Projectile
+	DoomLight.DisplayName: Doom Light
+	DoomIceShard.DisplayName: Doom Ice Shard
+}
+
+Bestiary: {
+	DreamAnomaly: It does not seem to belong here.
+	HollowAscended: The only thing keeping the Abyss together.
+	HollowAscendedLeftHand: The left hand of the keeper.
+	HollowAscendedRightHand: The right hand of the keeper.
+	VoidMinnow: An ordinary fish, laced with esseric power.
+	AbyssAngler: An anglerfish given the power to fly due to the esseric forces.
+	EssericSlime: A slime who consumed Esseric Ore.
+	StiriaticSlime: A slime who consumed Stiriatic Ore.
+}
+
+Buffs: {
+	BirdBuff: {
+		DisplayName: Bird Buff
+		Description: Funny little birds fight in a frenzy
+	}
+
+	ReactiveGravity: {
+		DisplayName: Reactive Gravity
+		Description: The reactive energies shatter your mobility. Platforms, hooks, and mounts will not work. Halved flight time.
+	}
+}
+
+Tiles: {
+	CosmiliteSlagTile.MapEntry: Cosmilite Slag
+	NatrisodicClusterTile.MapEntry: Natrisodic Cluster
+	SkylacStoneTile.MapEntry: Skylac Stone
+	SkylacSandTile.MapEntry: Skylac Sand
+	EssericOreTile.MapEntry: Esseric Ore
+	EsserforgeTile.MapEntry: Esserforge
+	StratostoneTile.MapEntry: Stratostone
+	StiriaticOreTile.MapEntry: Stiriatic Ore
+	ShadowspecOreTile.MapEntry: Shadowspec Ore
+}
+
+Biomes: {
+	SkyAbyssBiome: {
+		TownNPCDialogueName: the Sky Abyss
+		DisplayName: Sky Abyss
+	}
+}
+
+BossChecklist: {
+	AncientDoomsayer: {
+		SpawnInfo: Use a Sparkly Doomsayer Sigil.
+		Name: Ancient Doomsayer
+	}
+
+	HollowSpawn: {
+		Name: Noxus
+		SpawnInfo: Use an Entropic Skull.
+	}
+
+	DreamAnomaly: {
+		Name: ■■■■■ ■■■■■■■
+		SpawnInfo: Use ■■■■ ■■ ■■■■■■■■■■ in a Hallowed Desert
+	}
+
+	PrimordialWyrm: {
+		Name: Primordial Wyrm
+		SpawnInfo: Teleport while suffering Chaos State in the Abyss.
+	}
+
+	Sodis: {
+		Name: Sodis, the Reactive Guardian
+		SpawnInfo: Use a Reactive Core, crafted at an Esserforge.
+	}
+}
+
+Status: {
+	Slag: Slag from the cosmos has gathered in the sky...
+	Cluster: Reactive essences crystallize high above...
+	CeilingDeath: "{0} flew too high for the Guardian's liking."
+	GravityFlip: GRAVITY FLIP!
+}

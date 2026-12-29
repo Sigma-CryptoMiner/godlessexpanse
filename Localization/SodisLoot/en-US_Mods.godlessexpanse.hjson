@@ -1,0 +1,38 @@
+Items: {
+	BloodredReactiveCore: {
+		DisplayName: Bloodred Reactive Core
+		Tooltip: ""
+	}
+
+	AcidatedReactiveCore: {
+		DisplayName: Acidated Reactive Core
+		Tooltip: ""
+	}
+
+	NocticReactiveCore: {
+		DisplayName: Noctic Reactive Core
+		Tooltip: ""
+	}
+
+	WaterfreezeReactiveCore: {
+		DisplayName: Waterfreeze Reactive Core
+		Tooltip: ""
+	}
+
+	SodisTreasureBag: {
+		DisplayName: Treasure Bag (Sodis)
+		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
+	}
+
+	LoreSodis: {
+		DisplayName: Sodis
+		Tooltip: ""
+		Lore:
+			'''
+			The Exo-Mechanical trio are comprised of Exo Prisms, yes?
+			But that energy form is distilled from its true form to be easier to utilize.
+			This robot, named Sodis, contains the purest forms of Exo Energy that can be found.
+			They are highly reactive and unstable, however.
+			'''
+	}
+}
